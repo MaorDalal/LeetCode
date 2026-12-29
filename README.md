@@ -1,5 +1,7 @@
 # LeetCode
 
+[![Tests](https://github.com/MaorDalal/LeetCode/actions/workflows/tests.yml/badge.svg)](https://github.com/MaorDalal/LeetCode/actions/workflows/tests.yml)
+
 My LeetCode solutions in Python, grouped by pattern. 16 solved so far.
 
 ## Hash map and set
@@ -47,3 +49,7 @@ My LeetCode solutions in Python, grouped by pattern. 16 solved so far.
 | # | Problem | Level | Idea | Time |
 |---|---|---|---|---|
 | 238 | [Product of Array Except Self](0238-product-of-array-except-self/0238-product-of-array-except-self.py) | Medium | Products from the left times products from the right | O(n) |
+
+## Tests
+
+Every solution runs on small examples and edge cases, here with `pytest` and on GitHub with every push.
